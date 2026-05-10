@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 300px;
+      padding: 15px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f0f2f5;
+    }
+    h3 {
+      margin-top: 0;
+      color: #1877f2;
+      text-align: center;
+    }
+    label {
+      font-size: 12px;
+      font-weight: bold;
+      color: #333;
+    }
+    input {
+      width: 100%;
+      padding: 8px;
+      margin: 5px 0 15px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      box-sizing: border-box;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 10px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+    .btn-filter {
+      background-color: #42b72a;
+      color: white;
+    }
+    .btn-filter:hover { background-color: #36a420; }
+    
+    .btn-recent {
+      background-color: #1877f2;
+      color: white;
+    }
+    .btn-recent:hover { background-color: #166fe5; }
+
+    .btn-clear {
+      background-color: #e4e6eb;
+      color: #050505;
+    }
+    .btn-clear:hover { background-color: #d8dadf; }
+
+    #status {
+      font-size: 12px;
+      text-align: center;
+      margin-top: 10px;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <h3>Ferramentas do Instagram</h3>
+  
+  <label for="placeInput">Filtrar por local ou bairro:</label>
+  <input type="text" id="placeInput" placeholder="Ex: Copacabana, Barra, Ipanema">
+  
+  <button id="filterBtn" class="btn-filter">Aplicar Filtro</button>
+  <button id="recentBtn" class="btn-recent">Ordenar por Mais Recentes</button>
+  <button id="clearBtn" class="btn-clear">Remover Filtros</button>
+
+  <div id="status">Pronto para usar.</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

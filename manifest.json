@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Instagram Filter Pro - Carla",
+  "version": "1.0",
+  "description": "Permite filtrar publicações por local e ordenar por Mais Recentes no Instagram.",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["https://www.instagram.com/*"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.instagram.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
